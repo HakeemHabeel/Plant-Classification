@@ -1,0 +1,26 @@
+{
+    "overall": {
+      "accuracy": 0.965,
+      "macro_avg": {"precision": 0.963, "recall": 0.962, "f1": 0.962},
+      "weighted_avg": {"precision": 0.965, "recall": 0.965, "f1": 0.965},
+      "samples": 3109
+    },
+    "per_class": [
+      {"class": "Pepper__bell___Bacterial_spot", "precision": 0.987, "recall": 0.980, "f1": 0.983, "support": 151},
+      {"class": "Pepper__bell___healthy", "precision": 0.987, "recall": 0.996, "f1": 0.991, "support": 223},
+      {"class": "Potato___Early_blight", "precision": 0.987, "recall": 1.000, "f1": 0.993, "support": 150},
+      {"class": "Potato___Late_blight", "precision": 0.980, "recall": 0.973, "f1": 0.977, "support": 150},
+      {"class": "Potato___healthy", "precision": 0.958, "recall": 0.958, "f1": 0.958, "support": 24},
+      {"class": "Tomato_Bacterial_spot", "precision": 0.954, "recall": 0.978, "f1": 0.966, "support": 320},
+      {"class": "Tomato_Early_blight", "precision": 0.893, "recall": 0.833, "f1": 0.862, "support": 150},
+      {"class": "Tomato_Late_blight", "precision": 0.952, "recall": 0.969, "f1": 0.960, "support": 287},
+      {"class": "Tomato_Leaf_Mold", "precision": 0.952, "recall": 0.965, "f1": 0.959, "support": 144},
+      {"class": "Tomato_Septoria_leaf_spot", "precision": 0.942, "recall": 0.974, "f1": 0.958, "support": 267},
+      {"class": "Tomato_Spider_mites_Two_spotted_spider_mite", "precision": 0.972, "recall": 0.948, "f1": 0.960, "support": 252},
+      {"class": "Tomato__Target_Spot", "precision": 0.937, "recall": 0.906, "f1": 0.921, "support": 212},
+      {"class": "Tomato__Tomato_YellowLeaf__Curl_Virus", "precision": 0.989, "recall": 0.977, "f1": 0.983, "support": 482},
+      {"class": "Tomato__Tomato_mosaic_virus", "precision": 0.965, "recall": 0.965, "f1": 0.965, "support": 57},
+      {"class": "Tomato_healthy", "precision": 0.988, "recall": 1.000, "f1": 0.994, "support": 240}
+    ]
+  }
+  
